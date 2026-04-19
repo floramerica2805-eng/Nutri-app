@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>NutriApp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>NutriApp Inteligente</h1>
+
+<input type="number" id="edad" placeholder="Edad"><br><br>
+<input type="number" id="peso" placeholder="Peso (kg)"><br><br>
+<input type="number" id="altura" placeholder="Altura (cm)"><br><br>
+
+<select id="actividad">
+  <option value="">Nivel de actividad</option>
+  <option value="sedentario">Sedentario</option>
+  <option value="regular">Regular</option>
+  <option value="activo">Activo</option>
+</select>
+
+<br><br>
+
+<textarea id="alimentacion" placeholder="Describe tu alimentación diaria"></textarea>
+
+<br><br>
+
+<button onclick="analizar()">Analizar</button>
+
+<p id="resultado"></p>
+
+<script src="script.js"></script>
+
+</body>
+</html>
